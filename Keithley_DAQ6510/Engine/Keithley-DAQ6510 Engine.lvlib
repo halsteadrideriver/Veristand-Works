@@ -13,5 +13,6 @@
 		<Property Name="NI.LibItem.Scope" Type="Int">1</Property>
 		<Item Name="RT_ctrl.ctl" Type="VI" URL="../RT_ctrl.ctl"/>
 	</Item>
+	<Item Name="DAQ_Config.vi" Type="VI" URL="../DAQ_Config.vi"/>
 	<Item Name="RT Driver VI.vi" Type="VI" URL="../RT Driver VI.vi"/>
 </Library>
